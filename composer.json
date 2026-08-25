@@ -1,0 +1,8 @@
+{
+    "name": "dropui/dropui-wordpress-app",
+    "autoload": {
+        "psr-4": {
+            "DropUI\\": "src/"
+        }
+    }
+}

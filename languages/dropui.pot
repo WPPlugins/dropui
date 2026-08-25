@@ -1,0 +1,188 @@
+# Copyright (C) 2026 DropUI
+# This file is distributed under the same license as the DropUI plugin.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: DropUI 1.0.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-07-19 18:04+0000\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: dropui\n"
+
+#: src/Admin/AdminPage.php
+msgid "Connect to DropUI"
+msgstr ""
+
+#: src/Admin/AdminPage.php src/Admin/ExchangeCallbackHandler.php
+msgid "Open DropUI"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Reconnect to DropUI"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Form security check failed."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "The WordPress site is not currently connected to DropUI."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Redirecting to DropUI..."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "The WordPress site has been connected to DropUI."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "The WordPress site has been connected to DropUI, but automatic login failed. Try going to DropUI again."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "The callback data from DropUI is missing."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "The site identifier does not match this WordPress site."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Could not retrieve complete connection data from DropUI."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Warning:"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "The WordPress administrator email address has changed since the site was connected to DropUI."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Email used when connecting:"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Current WordPress email:"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "If this change was intentional, disconnect the integration and reconnect the WordPress site."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Status:"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "The WordPress site is connected to DropUI."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "The DropUI connection is incomplete. Reconnect the WordPress site."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "The WordPress site is not connected to DropUI yet."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Disconnect DropUI integration"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Are you sure you want to disconnect this WordPress site from your DropUI account?"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Debug"
+msgstr ""
+
+#: src/Admin/ExchangeCallbackHandler.php
+msgid "Unauthorized DropUI callback."
+msgstr ""
+
+#: src/Admin/ExchangeCallbackHandler.php
+msgid "Unauthorized"
+msgstr ""
+
+#: src/Admin/ExchangeCallbackHandler.php
+msgid "Redirecting to DropUI"
+msgstr ""
+
+#: src/Admin/ExchangeCallbackHandler.php
+msgid "The WordPress site has been connected to DropUI. Redirecting..."
+msgstr ""
+
+#: src/Service/DropuiService.php
+msgid "Missing DropUI base_url configuration."
+msgstr ""
+
+#: src/Service/DropuiService.php
+msgid "Invalid JSON response from DropUI."
+msgstr ""
+
+#: src/Service/DropuiService.php
+msgid "Invalid redirect URL from DropUI."
+msgstr ""
+
+#: src/Service/DropuiService.php
+msgid "Missing redirect URL from DropUI."
+msgstr ""
+
+#: src/Service/DropuiService.php
+msgid "Invalid master script URL from DropUI."
+msgstr ""
+
+#: src/Service/DropuiService.php
+msgid "Failed to exchange the DropUI connection code."
+msgstr ""
+
+#: src/Service/DropuiService.php
+msgid "Missing signed login credentials for the WordPress site."
+msgstr ""
+
+#: src/Service/DropuiService.php
+msgid "Invalid login URL from DropUI."
+msgstr ""
+
+#: src/Service/DropuiService.php
+msgid "Failed to create a signed login URL for the WordPress site."
+msgstr ""
+
+#: src/Service/DropuiService.php
+msgid "Missing disconnect credentials for the WordPress site."
+msgstr ""
+
+#: src/Service/DropuiService.php
+msgid "The DropUI integration has been disconnected."
+msgstr ""
+
+#: src/Service/DropuiService.php
+msgid "Failed to disconnect the WordPress site from DropUI."
+msgstr ""
+
+#: src/Service/StoreService.php
+msgid "Unable to initialize DropUI auth secret encryption."
+msgstr ""
+
+#: src/Service/StoreService.php
+msgid "Unable to encrypt DropUI auth secret."
+msgstr ""
+
+#: src/Service/StoreService.php
+msgid "Unable to encode DropUI auth secret."
+msgstr ""
+
+#: dropui-wordpress-app.php
+msgid "Connects a WordPress site to the DropUI service and loads configured DropUI campaigns on the site."
+msgstr ""
