@@ -1,174 +1,148 @@
-=== DropUI – Popups, Cart Abandonment Recovery and Marketing Automation ===
+=== DropUI - Popups, WhatsApp and Marketing Automation ===
 Contributors: dropui
-Tags: popup, woocommerce, cart recovery, lead generation, marketing automation
+Tags: ecommerce, lead generation, popup, whatsapp, woocommerce
 Requires at least: 6.3
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Turn visitors into customers using popups, forms, cart abandonment recovery, product recommendations, web push notifications, and WhatsApp messages.
+Generate leads and engage WordPress visitors with popups, forms, WhatsApp, web push, personalization, and marketing automation.
 
 == Description ==
 
-= Turn more WordPress visitors into customers =
+= Marketing automation for WordPress =
 
-DropUI is a campaign platform for WordPress and WooCommerce. Create targeted popups, bars, embedded forms, product recommendations, web push notifications, and WhatsApp campaigns from one dashboard.
+DropUI is a marketing automation platform for WordPress that helps you generate leads, engage visitors while they browse, and bring them back after they leave. Create popups, bars, embedded forms, Feed, web push notifications, and WhatsApp campaigns from one dashboard.
 
-Use DropUI to recover abandoned carts, collect leads, increase average order value, and bring visitors back after they leave your website.
+Collect contacts and marketing opt-ins, show relevant messages to selected audiences, and continue the conversation beyond a single website visit. A free plan is available.
 
-DropUI works on WordPress websites with or without WooCommerce. When WooCommerce is active, campaigns can use data about products, categories, variations, coupons, cart contents, cart value, free-shipping thresholds, and checkout stage.
+On any WordPress website, you can promote offers, content, events, and announcements and measure campaign results without editing your theme or site code.
 
-Create campaigns from scratch, start with a [prebuilt campaign template](https://dropui.com/en/scenarios), or use the AI Assistant to generate campaign copy, layout, and calls to action. A DropUI account is required, and a free plan is available.
+A DropUI account is required to create, publish, and analyze campaigns.
+
+= Why DropUI? =
+
+Instead of installing and managing separate plugins for popups, forms, WhatsApp, web push notifications, recommendations, and automation, you can run them together in DropUI. One platform gives you a consistent way to build campaigns, target audiences, personalize messages, and measure results across multiple communication channels.
 
 = What can you do with DropUI? =
 
-* **Recover abandoned WooCommerce carts** – re-engage shoppers with a relevant offer, discount code, or free-shipping incentive.
-* **Increase average order value** – show progress toward free shipping, a free gift, or a discount based on cart value.
-* **Collect leads and marketing opt-ins** – use popups and embedded forms to grow your contact list.
-* **Recommend products and create upsells** – promote bestsellers and bundles, or offer relevant upsells and cross-sells based on the page or product a visitor is viewing.
-* **Bring visitors back** – send web push notifications or WhatsApp messages after they leave your website.
-* **Personalize campaigns** – target visitors using page, device, language, traffic source, behavior, and WooCommerce data.
-* **Measure and improve performance** – track impressions, clicks, click-through rates, conversions, and A/B test results.
+* Collect contacts and marketing opt-ins with popups and embedded forms.
+* Promote offers, content, events, and important announcements on any WordPress website.
+* Show targeted popups, bars, and embedded content based on the page, traffic source, device, visitor behavior, and exit intent.
+* Bring visitors back after their session with web push notifications or WhatsApp.
+* Personalize communication for new and returning visitors.
+* Measure impressions, clicks, conversions, and A/B test results.
 
-= Built for WordPress, enhanced for WooCommerce =
+= Running WooCommerce? =
 
-On any WordPress website, you can use popups, bars, embedded forms, Feed, web push notifications, WhatsApp, and behavior-based display rules.
+DropUI uses WooCommerce store and cart data to power more relevant e-commerce campaigns. Target shoppers by product, category, variation, coupon, cart contents, cart value, free-shipping threshold, or checkout stage.
 
-In WooCommerce stores, campaigns can also respond to:
+Use this context to recover abandoned carts, recommend products, create upsell campaigns, help increase average order value, and encourage shoppers to complete checkout.
 
-* the product, category, tag, or variation being viewed,
-* cart contents and cart value,
-* applied coupons,
-* free-shipping thresholds,
-* the current checkout stage.
+= Communication channels =
 
-This lets you show a relevant message for each visitor instead of the same generic promotion to everyone.
+* **[Popup](https://dropui.com/en/communication-channels/popup)** - show offers, forms, and messages based on the page and visitor behavior.
+* **[Bar](https://dropui.com/en/communication-channels/announcement-bars)** - highlight promotions, announcements, limited-time offers, and free-shipping thresholds.
+* **[Embed](https://dropui.com/en/communication-channels/embedded-content)** - place forms, recommendations, and offers in selected areas of your website.
+* **[Feed](https://dropui.com/en/communication-channels/feed)** - add an onsite panel where visitors can return to current offers, updates, and recommendations while browsing.
+* **[Web push](https://dropui.com/en/communication-channels/web-push)** - remind visitors about new content, offers, events, and unfinished actions after they leave.
+* **[WhatsApp](https://dropui.com/en/communication-channels/whatsapp)** - send offers and reminders, then continue the conversation when a customer replies.
 
-= Engage visitors onsite and bring them back =
+= Display rules and personalization =
 
-* **[Popup](https://dropui.com/en/channels/popup)** – display an offer, form, or message based on the current page and visitor behavior.
-* **[Bar](https://dropui.com/en/channels/bar)** – highlight a promotion, limited-time offer, announcement, or free-shipping threshold in WooCommerce.
-* **[Embed](https://dropui.com/en/channels/embed)** – place a form, recommendation, or offer directly within a selected area of your website.
-* **[Feed](https://dropui.com/en/channels/feed)** – add an onsite panel where visitors can reopen current offers, updates, and recommendations while browsing.
-* **[Web push](https://dropui.com/en/channels/web-push)** – remind visitors about a promotion, product, abandoned cart, or unfinished purchase after they leave.
-* **[WhatsApp](https://dropui.com/en/channels/whatsapp)** – send offers and reminders, then continue the conversation when a customer replies.
+In DropUI Builder, you can decide who sees a campaign, where it appears, when it is triggered, and how often a visitor sees it.
 
-= Show the right message at the right time =
+Campaigns can respond to:
 
-You decide who sees a campaign, where it appears, and when it is triggered.
+* the current page or WordPress content type,
+* a visitor's first or repeat visit,
+* onsite behavior, including exit intent,
+* device, language, traffic source, and UTM parameters,
+* user login status,
+* schedules, display delays, and frequency limits.
 
-A campaign can respond to:
+If you use WooCommerce, campaigns can also take into account the product, category, tag, variation, coupon, cart contents, cart value, free-shipping threshold, and checkout stage.
 
-* the current page,
-* whether this is the visitor’s first or a repeat visit,
-* visitor behavior, including exit intent,
-* device, language, and traffic source,
-* UTM parameters and login status,
-* scheduling and frequency controls.
+= Creating campaigns =
 
-= Create campaigns without starting from scratch =
+You can build a campaign from scratch, use a [prebuilt e-commerce scenario](https://dropui.com/en/scenarios), or describe your goal to the AI Assistant. Scenarios are especially useful for WooCommerce stores, and the Assistant can suggest copy, layout, and calls to action.
 
-Build a campaign yourself, customize a [prebuilt template](https://dropui.com/en/scenarios), or describe your goal to the AI Assistant. The Assistant can suggest campaign copy, layout, and calls to action.
+On the Start plan and above, an onboarding specialist helps you configure DropUI, publish your first campaigns, and review results.
 
-Paid plans include support from an onboarding specialist who can help you configure DropUI, launch campaigns, review performance, and decide what to improve next.
+= How to get started =
 
-= How does it work? =
+1. Install and activate the DropUI plugin.
+2. Connect your WordPress website to your DropUI account.
+3. Choose an e-commerce scenario, use the AI Assistant, or create your own campaign.
+4. Set the audience and display rules.
+5. Publish the campaign and analyze the results.
 
-1. **Install and connect** – install the plugin and connect your WordPress website to a DropUI account.
-2. **Create a campaign** – start with a template, use the AI Assistant, or build your own campaign.
-3. **Publish and optimize** – choose targeting rules, publish the campaign, and track and improve its performance.
+New customers receive 99% off the first three months of any monthly plan. On the Start plan and above, an onboarding specialist helps you set up DropUI and optimize your scenarios.
 
-= Start free or get expert support =
+[View plans and pricing](https://dropui.com/en/pricing?utm_source=wordpress_org&utm_medium=plugin_listing&utm_campaign=intro_99)
 
-Start with the free plan, or get 99% off the first month of a paid plan with the code **DROPUI99**. Paid plans start at $19 per month and include onboarding support. WhatsApp is available as a separately billed add-on channel.
+The offer is available once to new customers. Standard pricing for the selected plan applies from the fourth month.
 
-If you already use another popup or marketing automation tool, you may be eligible for help migrating to DropUI for $1. The scope and terms are available on the [migration offer page](https://dropui.com/en/migration).
-
-[Explore all DropUI features](https://dropui.com/en)
-
-[View current plans and pricing](https://dropui.com/en/pricing)
+[Explore DropUI features](https://dropui.com/en)
 
 == Compatibility ==
 
-The plugin requires WordPress 6.3 or newer.
+The plugin requires WordPress 6.3 or newer and PHP 7.4 or newer.
 
-The plugin was also tested up to WordPress 7.0.
+The plugin has been tested up to WordPress 7.0.
 
-Each WordPress site connects to DropUI independently. In a WordPress Multisite network, every site has its own DropUI connection, configuration, and campaigns.
+In a WordPress Multisite network, each site connects to DropUI independently and has its own configuration and campaigns.
 
 == Installation ==
 
-1. In your WordPress dashboard, go to **Plugins → Add New**.
+1. In your WordPress dashboard, go to **Plugins -> Add New**.
 2. Search for **DropUI**.
 3. Install and activate the plugin.
 4. Open DropUI in your WordPress dashboard.
 5. Sign in or create a DropUI account.
-6. Confirm that you want to connect your website.
-7. Choose a prebuilt campaign template or create your first campaign.
-
-In a WordPress Multisite network, connect each site to DropUI separately.
+6. Confirm the site connection.
+7. Choose an e-commerce scenario, campaign template, or create your first campaign.
 
 == Frequently Asked Questions ==
 
-= Can I set up DropUI myself, or do I have to start from scratch? =
-
-You can set it up yourself, and you do not have to start from scratch. After installing the plugin, choose a prebuilt campaign template, use the AI Assistant, or build a campaign yourself. You can launch your first campaign in a few straightforward steps.
-
-= Will I receive help with setup and campaign management? =
-
-Yes. Paid plans include support from an onboarding specialist who can help you configure DropUI, prepare and launch campaigns, and analyze their results.
-
-= Can I match campaigns to my website design? =
-
-Yes. You can customize the content, colors, layout, images, calls to action, and display behavior to match your brand and WordPress theme.
-
 = Do I need WooCommerce? =
 
-No. DropUI also works on WordPress websites that do not use WooCommerce.
-
-WooCommerce is only required for features that use products, categories, variations, coupons, cart contents, order value, or the checkout stage.
-
-= Can I target different visitors and measure campaign performance? =
-
-Yes. Campaigns can respond to the current page, device, traffic source, language, and visitor behavior.
-
-In WooCommerce, campaigns can also use product, category, coupon, cart, order-value, and checkout-stage information.
-
-You can track results using impressions, clicks, click-through rates, conversions, and A/B tests.
+No. DropUI also works on WordPress websites without WooCommerce. WooCommerce is only needed for features that use store data such as products, coupons, cart contents, order value, or checkout stage.
 
 = Do I need a DropUI account? =
 
-Yes. The plugin connects your WordPress website to the DropUI service, where campaigns are created, published, and measured.
+Yes. The plugin connects your WordPress website to the DropUI service, where you create, publish, and analyze campaigns.
 
-= Does DropUI send data to an external service? =
+= Can I match campaigns to my website design? =
 
-Yes. The plugin connects your website to the DropUI service to create, publish, and measure campaigns. See the External Service section below for details about the service provider and processed data.
+Yes. You can customize content, colors, layout, images, calls to action, and display rules to match your brand and WordPress theme.
+
+= Can I target campaigns to different visitors? =
+
+Yes. Campaigns can respond to the page, device, language, traffic source, UTM parameters, login status, and visitor behavior. If you use WooCommerce, they can also use product, coupon, cart, and checkout information.
 
 = Does DropUI support WordPress Multisite? =
 
-Yes. Each site in a Multisite network connects to DropUI independently and has its own configuration and campaigns.
+Yes. Each site in a Multisite network connects to DropUI separately and has its own campaigns.
 
 = Where can I get support? =
 
-General questions about installation, activation, compatibility, and common plugin issues can be submitted through the WordPress.org support forum.
+General questions about installation, activation, compatibility, and common plugin issues can be posted on the WordPress.org support forum.
 
-For questions about your account, payments, a specific site, campaign configuration, private data, or backend diagnostics, contact DropUI support.
+For account, payment, specific site, campaign configuration, private data, or backend diagnostics questions, contact DropUI support:
 
-DropUI support:
 support@dropui.com
-
-Registered users can also contact support through the DropUI panel.
 
 == External Service ==
 
-This plugin connects your WordPress website to DropUI, an external software service. A DropUI account is required to create, publish, and analyze campaigns.
+This plugin connects your WordPress website to DropUI, an external online service. A DropUI account is required to create, publish, and analyze campaigns.
 
 Service provider:
 E-TRADE SOLUTIONS Sp. z o.o.
 
-When the site administrator starts the connection process, the plugin sends the information required to identify and connect the WordPress website, including:
+When the administrator starts the connection process, the plugin sends information required to identify and connect the WordPress website, including:
 
 * a unique site identifier,
 * the WordPress site name,
@@ -176,26 +150,26 @@ When the site administrator starts the connection process, the plugin sends the 
 * the connection callback URL,
 * the WordPress administrator email address,
 * the platform identifier,
-* information indicating whether the site already has an authentication secret.
+* information about whether the site already has an authentication secret.
 
-For authenticated actions such as signing in to DropUI or disconnecting the site, the plugin sends a signed request containing the site identifier, the requested action, a timestamp, a nonce, and a cryptographic signature.
+For authenticated actions such as signing in to DropUI or disconnecting the site, the plugin sends a signed request containing the site identifier, requested action, timestamp, nonce value, and cryptographic signature.
 
-After you connect your website, the service may process information needed to select, display, and measure campaigns, including:
+After the site is connected, the service may process information needed to select, display, and measure campaigns, including:
 
-* the URL of the page being visited,
+* the URL of the visited page,
 * campaign identifiers,
 * impressions, clicks, and conversions,
 * device, language, and traffic-source information,
 * user behavior related to a campaign,
 * information voluntarily submitted through forms, such as an email address or phone number.
 
-If the website uses WooCommerce, the processed context may also include the product, category, variation, coupon, cart contents, cart value, and checkout stage.
+If the website uses WooCommerce, the processed context may also include product, category, variation, coupon, cart contents, cart value, and checkout stage.
 
 The exact scope of processed information depends on the website configuration, enabled features, and active campaigns.
 
-The plugin does not connect the site to DropUI until the site administrator explicitly starts the connection process.
+The plugin does not connect the site to DropUI until the administrator explicitly starts the connection process.
 
-[DropUI service](https://dropui.com/)
+[DropUI service](https://dropui.com/en)
 
 [DropUI Terms of Service](https://dropui.com/terms-of-service.pdf)
 
@@ -205,25 +179,36 @@ The plugin does not connect the site to DropUI until the site administrator expl
 
 == Screenshots ==
 
-1. The DropUI dashboard for choosing a campaign goal and channel.
-2. Prebuilt campaigns for onsite engagement and follow-up messaging.
-3. A marketing calendar for planning campaigns around upcoming events and shopping occasions.
-4. Building a cart recovery popup with the AI Assistant.
-5. A lead-generation form collecting an email address and marketing opt-in.
-6. A free-shipping progress bar built in the editor.
-7. A product recommendation block embedded in a page.
+1. Popup for recovering abandoned carts in an online store.
+2. WhatsApp popup that invites visitors to start a conversation.
+3. Newsletter signup and discount form.
+4. Free shipping threshold bar.
+5. Product recommendations embedded on a page.
+6. Countdown campaign for limited-time offers.
+7. Wheel of fortune or scratch card for collecting visitor contacts.
+8. Survey embedded on a page for collecting visitor feedback.
+9. DropUI dashboard for choosing campaign goals and channels.
+10. List of popups and campaigns published on your site.
+11. Campaign editor for creating and personalizing onsite messages.
+12. Campaign analytics: impressions, clicks, and conversions.
+13. Web push notifications for important updates, such as products coming back in stock.
+14. WhatsApp discount messages that encourage shoppers to return to the store.
 
 == Changelog ==
+
+= 1.0.1 =
+
+* After activation, the plugin opens the DropUI screen so the connection can be started right away.
 
 = 1.0.0 =
 
 * Initial public release.
 * Connects an individual WordPress site to DropUI.
-* Supports independent connections for sites in a WordPress Multisite network.
+* Supports independent connections for sites in WordPress Multisite.
 * Does not require WooCommerce.
 
 == Upgrade Notice ==
 
-= 1.0.0 =
+= 1.0.1 =
 
-Initial public release.
+After activation, the plugin opens the DropUI screen so the connection can be started right away.
