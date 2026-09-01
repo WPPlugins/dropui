@@ -1,10 +1,10 @@
-=== DropUI - Popups, WhatsApp and Marketing Automation ===
+=== DropUI - Popups, Forms and Marketing Automation ===
 Contributors: dropui
 Tags: ecommerce, lead generation, popup, whatsapp, woocommerce
 Requires at least: 6.3
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.0.1
+Stable tag: 1.0.2
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -79,9 +79,9 @@ On the Start plan and above, an onboarding specialist helps you configure DropUI
 4. Set the audience and display rules.
 5. Publish the campaign and analyze the results.
 
-New customers receive 99% off the first three months of any monthly plan. On the Start plan and above, an onboarding specialist helps you set up DropUI and optimize your scenarios.
+New customers receive 70% off the first three months of any monthly plan. On the Start plan and above, an onboarding specialist helps you set up DropUI and optimize your scenarios.
 
-[View plans and pricing](https://dropui.com/en/pricing?utm_source=wordpress_org&utm_medium=plugin_listing&utm_campaign=intro_99)
+[View plans and pricing](https://dropui.com/en/pricing?utm_source=wordpress_org&utm_medium=plugin_listing&utm_campaign=intro_70)
 
 The offer is available once to new customers. Standard pricing for the selected plan applies from the fourth month.
 
@@ -180,21 +180,24 @@ The plugin does not connect the site to DropUI until the administrator explicitl
 == Screenshots ==
 
 1. Popup for recovering abandoned carts in an online store.
-2. WhatsApp popup that invites visitors to start a conversation.
-3. Newsletter signup and discount form.
-4. Free shipping threshold bar.
-5. Product recommendations embedded on a page.
-6. Countdown campaign for limited-time offers.
-7. Wheel of fortune or scratch card for collecting visitor contacts.
-8. Survey embedded on a page for collecting visitor feedback.
-9. DropUI dashboard for choosing campaign goals and channels.
-10. List of popups and campaigns published on your site.
-11. Campaign editor for creating and personalizing onsite messages.
-12. Campaign analytics: impressions, clicks, and conversions.
-13. Web push notifications for important updates, such as products coming back in stock.
-14. WhatsApp discount messages that encourage shoppers to return to the store.
+2. Newsletter signup and discount form.
+3. Free shipping threshold bar.
+4. Product recommendations embedded on a page.
+5. Countdown campaign for limited-time offers.
+6. Wheel of fortune or scratch card for collecting visitor contacts.
+7. Survey embedded on a page for collecting visitor feedback.
+8. DropUI dashboard for choosing campaign goals and channels.
+9. List of popups and campaigns published on your site.
+10. Campaign editor for creating and personalizing onsite messages.
+11. Campaign analytics: impressions, clicks, and conversions.
+12. Web push notifications for important updates, such as products coming back in stock.
+13. WhatsApp discount messages that encourage shoppers to return to the store.
 
 == Changelog ==
+
+= 1.0.2 =
+
+* Updated the plugin name.
 
 = 1.0.1 =
 
