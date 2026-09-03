@@ -1,10 +1,10 @@
-=== DropUI - Popups, Forms and Marketing Automation ===
+=== DropUI – Popups & Marketing Automation ===
 Contributors: dropui
 Tags: ecommerce, lead generation, popup, whatsapp, woocommerce
 Requires at least: 6.3
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.0.2
+Stable tag: 1.0.3
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -194,6 +194,10 @@ The plugin does not connect the site to DropUI until the administrator explicitl
 13. WhatsApp discount messages that encourage shoppers to return to the store.
 
 == Changelog ==
+
+= 1.0.3 =
+
+* Updated the plugin name.
 
 = 1.0.2 =
 
