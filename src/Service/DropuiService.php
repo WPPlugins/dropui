@@ -101,7 +101,7 @@ class DropuiService
             'store_url' => $storeData['store_url'],
             'callback_url' => $storeData['callback_url'],
             'admin_email' => $storeData['admin_email'],
-            'platform' => 'wordpress',
+            'platform' => $storeData['platform'] ?? 'wordpress',
             'has_auth_secret' => !empty($storeData['has_auth_secret']),
         ];
 
@@ -310,12 +310,25 @@ class DropuiService
 
         $signature = hash_hmac('sha256', $message, $authSecret);
 
+        // Report the current platform on every admin login so DropUI relabels
+        // the site when WooCommerce is installed or removed after connecting.
+        // The backend verifies it with a second signature over the same
+        // message extended by a version marker and the platform value.
+        $platform = (new StoreService())->getPlatform();
+        $platformSignature = hash_hmac(
+            'sha256',
+            $message . "\n2\n" . $platform,
+            $authSecret
+        );
+
         $payload = [
             'action' => $action,
             'store_id' => $storeId,
             'timestamp' => $timestamp,
             'nonce' => $nonce,
             'signature' => $signature,
+            'platform' => $platform,
+            'platform_signature' => $platformSignature,
         ];
 
         $response = wp_remote_post(

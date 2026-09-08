@@ -22,9 +22,19 @@ class StoreService
             'store_url' => get_site_url(),
             'callback_url' => admin_url('admin-post.php?action=dropui_exchange_callback'),
             'admin_email' => get_option('admin_email'),
-            'platform' => 'wordpress',
+            'platform' => $this->getPlatform(),
             'has_auth_secret' => $this->getAuthSecret() !== null && $this->getConnectedStoreId() !== null,
         ];
+    }
+
+    /**
+     * Platform label DropUI uses to pick the builder features for this site.
+     * WooCommerce is detected by its main class, which exists only while the
+     * WooCommerce plugin is active.
+     */
+    public function getPlatform(): string
+    {
+        return class_exists('WooCommerce') ? 'woocommerce' : 'wordpress';
     }
 
     public function getStoreId(): ?string

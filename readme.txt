@@ -4,7 +4,7 @@ Tags: lead generation, optin, popup, whatsapp, woocommerce
 Requires at least: 6.3
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.0.4
+Stable tag: 1.0.5
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -194,6 +194,10 @@ The plugin does not connect the site to DropUI until the administrator explicitl
 13. WhatsApp discount messages that encourage shoppers to return to the store.
 
 == Changelog ==
+
+= 1.0.5 =
+
+* Sites running WooCommerce are now reported as WooCommerce, so DropUI can offer store features.
 
 = 1.0.4 =
 
