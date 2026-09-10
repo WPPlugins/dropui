@@ -1,11 +1,12 @@
+# DropUI interface strings.
 # Copyright (C) 2026 DropUI
-# This file is distributed under the same license as the DropUI plugin.
+# This file is distributed under the same license as the DropUI package.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: DropUI 1.0.0\n"
-"Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-07-19 18:04+0000\n"
+"Project-Id-Version: DropUI 1.0.2\n"
+"Report-Msgid-Bugs-To: support@dropui.com\n"
+"POT-Creation-Date: 2026-09-09 22:50+0200\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -21,6 +22,10 @@ msgstr ""
 
 #: src/Admin/AdminPage.php src/Admin/ExchangeCallbackHandler.php
 msgid "Open DropUI"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Open DropUI dashboard"
 msgstr ""
 
 #: src/Admin/AdminPage.php
@@ -60,6 +65,50 @@ msgid "Could not retrieve complete connection data from DropUI."
 msgstr ""
 
 #: src/Admin/AdminPage.php
+msgid "Connected"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Your website is connected"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Open the DropUI dashboard to create and publish campaigns."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Connection incomplete"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Complete your connection"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Some connection details are missing. Your website is not fully connected to DropUI yet."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Not connected"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Connect your website"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Sign in or create a free DropUI account to connect your website."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "DropUI - More Sales from the Traffic You Already Have"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Capture leads, recover abandoned carts and grow sales. Reach visitors with relevant offers while they browse your site and after they leave."
+msgstr ""
+
+#: src/Admin/AdminPage.php
 msgid "Warning:"
 msgstr ""
 
@@ -80,19 +129,76 @@ msgid "If this change was intentional, disconnect the integration and reconnect 
 msgstr ""
 
 #: src/Admin/AdminPage.php
-msgid "Status:"
+msgid "Website"
 msgstr ""
 
 #: src/Admin/AdminPage.php
-msgid "The WordPress site is connected to DropUI."
+msgid "Opens in a new tab. Your WordPress panel stays open."
 msgstr ""
 
 #: src/Admin/AdminPage.php
-msgid "The DropUI connection is incomplete. Reconnect the WordPress site."
+msgid "Campaigns and results"
 msgstr ""
 
 #: src/Admin/AdminPage.php
-msgid "The WordPress site is not connected to DropUI yet."
+msgid "Campaign editor and AI Assistant"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Audiences and display rules"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Statistics and A/B tests"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Start with the Free plan"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "No credit card required"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Free plan limits apply. WhatsApp is billed separately."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Plans and limits"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Start with one campaign"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "After connecting your website, you will create and publish campaigns in the DropUI dashboard."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+#, php-format
+msgid "Choose a %s, use the AI Assistant or create your own campaign. Based on your description, the Assistant suggests copy, a layout and calls to action."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "ready-made scenario"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Help from an onboarding specialist"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "On the Start plan and above, a specialist helps you set up DropUI, create and launch campaigns, and review results. You also get advice on improvements and next steps."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Support"
 msgstr ""
 
 #: src/Admin/AdminPage.php
@@ -101,10 +207,6 @@ msgstr ""
 
 #: src/Admin/AdminPage.php
 msgid "Are you sure you want to disconnect this WordPress site from your DropUI account?"
-msgstr ""
-
-#: src/Admin/AdminPage.php
-msgid "Debug"
 msgstr ""
 
 #: src/Admin/ExchangeCallbackHandler.php
@@ -181,8 +283,4 @@ msgstr ""
 
 #: src/Service/StoreService.php
 msgid "Unable to encode DropUI auth secret."
-msgstr ""
-
-#: dropui-wordpress-app.php
-msgid "Connects a WordPress site to the DropUI service and loads configured DropUI campaigns on the site."
 msgstr ""

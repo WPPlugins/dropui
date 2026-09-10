@@ -1,0 +1,248 @@
+.dropui-admin {
+    max-width: 1080px;
+    color: #1d2327;
+    letter-spacing: 0;
+}
+
+.dropui-admin:lang(ko) {
+    word-break: keep-all;
+}
+
+.dropui-admin *,
+.dropui-admin *::before,
+.dropui-admin *::after {
+    box-sizing: border-box;
+}
+
+.dropui-intro {
+    padding: 16px 0 24px;
+}
+
+.dropui-admin .dropui-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 0;
+    padding: 0;
+    font-size: 22px;
+    font-weight: 600;
+    line-height: 1.4;
+    overflow-wrap: anywhere;
+}
+
+.dropui-brand > span {
+    min-width: 0;
+}
+
+.dropui-admin .dropui-intro-summary {
+    max-width: 80ch;
+    margin: 14px 0 0;
+    color: #50575e;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.dropui-brand img {
+    flex: 0 0 40px;
+    border-radius: 8px;
+}
+
+.dropui-admin h2 {
+    margin: 0 0 12px;
+    font-size: 20px;
+    line-height: 1.4;
+}
+
+.dropui-admin h3 {
+    margin: 0 0 12px;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.dropui-admin p,
+.dropui-admin dd,
+.dropui-admin a,
+.dropui-admin h2,
+.dropui-admin h3 {
+    overflow-wrap: anywhere;
+}
+
+.dropui-connection {
+    display: grid;
+    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+    gap: 40px;
+    padding: 28px 0 32px;
+    border-block: 1px solid #c3c4c7;
+}
+
+.dropui-admin .dropui-status {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin: 0 0 12px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.dropui-status--connected,
+.dropui-free {
+    color: #12633b;
+}
+
+.dropui-status--incomplete {
+    color: #8a4b00;
+}
+
+.dropui-summary {
+    max-width: 56ch;
+    margin: 0 0 22px;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.dropui-site {
+    margin: 0 0 22px;
+    padding-inline-start: 12px;
+    border-inline-start: 3px solid #c3c4c7;
+}
+
+.dropui-site dt {
+    margin-bottom: 4px;
+    color: #50575e;
+    font-size: 12px;
+}
+
+.dropui-site dd {
+    margin: 0;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.6;
+}
+
+.dropui-site .dropui-site-url {
+    color: #50575e;
+    font-size: 13px;
+    font-weight: 400;
+}
+
+.dropui-admin .dropui-connect-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    min-height: 44px;
+    max-width: 100%;
+    padding: 8px 18px;
+    font-size: 14px;
+    line-height: 1.5;
+    white-space: normal;
+}
+
+.dropui-admin .dashicons {
+    flex: 0 0 20px;
+}
+
+.dropui-admin .description {
+    margin-top: 10px;
+    color: #50575e;
+    font-style: normal;
+    line-height: 1.6;
+}
+
+.dropui-account {
+    padding-inline-start: 32px;
+    border-inline-start: 1px solid #c3c4c7;
+}
+
+.dropui-account p {
+    line-height: 1.7;
+}
+
+.dropui-free,
+.dropui-checklist li {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+}
+
+.dropui-admin .dropui-free {
+    margin: 12px 0 0;
+    line-height: 1.6;
+}
+
+.dropui-checklist {
+    margin: 20px 0;
+}
+
+.dropui-checklist li {
+    margin-bottom: 16px;
+    line-height: 1.6;
+}
+
+.dropui-guidance {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 32px;
+    padding: 28px 0;
+}
+
+.dropui-guidance h2 {
+    font-size: 18px;
+}
+
+.dropui-guidance p {
+    margin: 0;
+    color: #50575e;
+    font-size: 14px;
+    line-height: 1.7;
+}
+
+.dropui-guidance p + p {
+    margin-top: 10px;
+}
+
+.dropui-support {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 24px 0;
+    border-top: 1px solid #c3c4c7;
+}
+
+.dropui-support h2 {
+    font-size: 15px;
+}
+
+.dropui-support .button {
+    max-width: 100%;
+    white-space: normal;
+}
+
+@media (max-width: 960px) {
+    .dropui-connection {
+        gap: 24px;
+    }
+
+    .dropui-account {
+        padding-inline-start: 24px;
+    }
+}
+
+@media (max-width: 600px) {
+    .dropui-connection,
+    .dropui-guidance {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .dropui-account {
+        padding: 24px 0 0;
+        border-inline-start: 0;
+        border-top: 1px solid #c3c4c7;
+    }
+
+    .dropui-support {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}

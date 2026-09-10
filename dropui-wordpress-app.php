@@ -4,7 +4,7 @@
 Plugin Name: DropUI – Popups, Lead Generation & Marketing Automation
 Plugin URI: https://dropui.com/integrations/wordpress
 Description: Connect your WordPress site to DropUI and manage your campaigns from your DropUI account.
-Version: 1.0.5
+Version: 1.0.6
 Requires at least: 6.3
 Requires PHP: 7.4
 Author: DropUI
@@ -20,7 +20,7 @@ if (!defined('ABSPATH')) {
 }
 
 if (!defined('DROPUI_VERSION')) {
-    define('DROPUI_VERSION', '1.0.5');
+    define('DROPUI_VERSION', '1.0.6');
 }
 
 require_once __DIR__ . '/vendor/autoload.php';
@@ -35,6 +35,13 @@ add_action('admin_enqueue_scripts', function ($hook) {
     if ($hook !== 'toplevel_page_dropui') {
         return;
     }
+
+    wp_enqueue_style(
+        'dropui-admin',
+        plugin_dir_url(__FILE__) . 'assets/css/admin.css',
+        ['dashicons'],
+        DROPUI_VERSION
+    );
 
     wp_enqueue_script(
         'dropui-admin',
