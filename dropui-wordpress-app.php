@@ -1,10 +1,10 @@
 <?php
 
 /*
-Plugin Name: DropUI – Popups, Lead Generation & Marketing Automation
+Plugin Name: DropUI for WooCommerce
 Plugin URI: https://dropui.com/integrations/wordpress
 Description: Connect your WordPress site to DropUI and manage your campaigns from your DropUI account.
-Version: 1.0.7
+Version: 1.0.8
 Requires at least: 6.3
 Requires PHP: 7.4
 Author: DropUI
@@ -20,7 +20,7 @@ if (!defined('ABSPATH')) {
 }
 
 if (!defined('DROPUI_VERSION')) {
-    define('DROPUI_VERSION', '1.0.7');
+    define('DROPUI_VERSION', '1.0.8');
 }
 
 require_once __DIR__ . '/vendor/autoload.php';
@@ -52,16 +52,18 @@ add_action('before_woocommerce_init', function () {
     }
 });
 
-// WooCommerce registers checkout fields at init priority 0.
-add_action('init', function () {
-    load_plugin_textdomain('dropui', false, dirname(plugin_basename(__FILE__)) . '/languages');
-
-    if (determine_locale() === 'pl_PL') {
+function dropui_load_bundled_polish_translations(?string $locale = null): void
+{
+    if (($locale ?? determine_locale()) === 'pl_PL') {
         // Keep WordPress.org translations and supplement them with bundled Polish strings.
         get_translations_for_domain('dropui');
         load_textdomain('dropui', __DIR__ . '/languages/dropui-pl_PL.mo', 'pl_PL');
     }
-}, -1);
+}
+
+// WooCommerce registers checkout fields at init priority 0.
+add_action('init', 'dropui_load_bundled_polish_translations', -1, 0);
+add_action('change_locale', 'dropui_load_bundled_polish_translations');
 
 add_action('admin_enqueue_scripts', function ($hook) {
     if ($hook !== 'toplevel_page_dropui') {

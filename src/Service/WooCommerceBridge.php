@@ -28,17 +28,13 @@ class WooCommerceBridge
     public function handle(): void
     {
         nocache_headers();
-        if ($_SERVER['REQUEST_METHOD'] !== 'POST') {
+        if (!isset($_SERVER['REQUEST_METHOD']) || $_SERVER['REQUEST_METHOD'] !== 'POST') {
             wp_send_json_error(['code' => 'method_not_allowed'], 405);
         }
         if (!is_ssl()) {
             wp_send_json_error(['code' => 'https_required'], 403);
         }
-        $stream = fopen('php://input', 'rb');
-        $raw = $stream ? stream_get_contents($stream, 8193) : false;
-        if ($stream) {
-            fclose($stream);
-        }
+        $raw = file_get_contents('php://input', false, null, 0, 8193);
         if (!is_string($raw) || strlen($raw) > 8192) {
             wp_send_json_error(['code' => 'invalid_request'], 400);
         }
@@ -51,13 +47,17 @@ class WooCommerceBridge
         $secret = $store->getAuthSecret();
         $timestamp = isset($data['timestamp']) ? (string) $data['timestamp'] : '';
         $nonce = isset($data['nonce']) ? (string) $data['nonce'] : '';
-        $signature = isset($_SERVER['HTTP_X_DROPUI_SIGNATURE']) ? (string) $_SERVER['HTTP_X_DROPUI_SIGNATURE'] : '';
+        $signature = isset($_SERVER['HTTP_X_DROPUI_SIGNATURE'])
+            ? filter_var(wp_unslash($_SERVER['HTTP_X_DROPUI_SIGNATURE']), FILTER_VALIDATE_REGEXP, [
+                'options' => ['regexp' => '/^[a-f0-9]{64}$/D'],
+            ])
+            : false;
         if (
             !$store->hasCompleteConnection() || !$store->hasCommerceSync() || !$storeId || !$secret ||
             ($data['store_id'] ?? '') !== $storeId ||
             !preg_match('/^[0-9]+$/D', $timestamp) || abs(time() - (int) $timestamp) > self::MAX_AGE ||
             !preg_match('/^[a-f0-9]{32}$/', $nonce) ||
-            !preg_match('/^[a-f0-9]{64}$/', $signature)
+            $signature === false
         ) {
             wp_send_json_error(['code' => 'unauthorized'], 401);
         }
@@ -67,6 +67,8 @@ class WooCommerceBridge
         }
         $nonceKey = self::REQUEST_NONCE_PREFIX . hash('sha256', $storeId . ':' . $nonce);
         global $wpdb;
+        // The unique option key reserves the nonce atomically across concurrent requests.
+        // add_option() can update an existing row on a duplicate key.
         $claimed = $wpdb->query($wpdb->prepare(
             "INSERT IGNORE INTO {$wpdb->options} (option_name, option_value, autoload) VALUES (%s, %s, %s)",
             $nonceKey,
@@ -77,6 +79,7 @@ class WooCommerceBridge
             wp_send_json_error(['code' => 'unauthorized'], 401);
         }
         if (random_int(0, 63) === 0) {
+            // These private rows are never read through the options cache.
             $wpdb->query($wpdb->prepare(
                 "DELETE FROM {$wpdb->options} WHERE option_name LIKE %s AND CAST(option_value AS UNSIGNED) < %d LIMIT 500",
                 $wpdb->esc_like(self::REQUEST_NONCE_PREFIX) . '%',

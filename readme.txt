@@ -1,10 +1,10 @@
 === DropUI for WooCommerce ===
 Contributors: dropui
-Tags: woocommerce, crm, marketing automation, abandoned cart, email marketing
+Tags: woocommerce, abandoned cart, marketing automation, customer segmentation, free shipping bar
 Requires at least: 6.3
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.7
+Stable tag: 1.0.8
 License: GPL v2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -14,7 +14,7 @@ Turn store visitors into customers. Use WooCommerce data to increase order value
 
 = First purchases, bigger baskets and repeat orders =
 
-Shoppers browse your products and leave without placing an order. Others buy once and rarely come back. With DropUI, you can show an offer during their visit or send a message when they leave a cart behind or are likely to need their next order.
+Some shoppers browse your products and leave without placing an order. Others buy once and rarely come back. With DropUI, you can show an offer while they browse, remind them about items left in their cart, or follow up when they may be ready to reorder.
 
 Connect your store to use WooCommerce product, cart and order data in DropUI. In one dashboard, choose who sees an offer and when, launch automations and review the results.
 
@@ -25,10 +25,10 @@ Connect your store to use WooCommerce product, cart and order data in DropUI. In
 * **Help shoppers complete their purchase.** Choose how long to wait before sending an abandoned cart reminder. The email shows the products left behind and a link back to the cart. Once DropUI records the order, it stops sending reminders for that cart.
 * **Encourage the next order.** Sell pet food? Send a link to the product a month after purchase, when supplies may be running low. For customers who have been away for a while, prepare an offer based on their past orders.
 
-= What do your shoppers gain? =
+= How does this help your shoppers? =
 
 * **Find a relevant product sooner.** Shoppers can see recommendations beside a product they are viewing or on the cart page.
-* **See the terms before ordering.** Show how much more they need for free shipping or when an offer ends.
+* **See offer details before checkout.** Shoppers can tell how much more they need to spend to get free shipping or when a promotion ends.
 * **Come back for a product they want.** Shoppers can follow a link to their cart or sign up for a notification when a product is back in stock or its price drops.
 
 = Tags and segments based on purchases =
@@ -56,7 +56,7 @@ The plugin has been tested with WordPress 7.1.5.
 == Installation ==
 
 1. **Connect your store.** In your WordPress dashboard, go to **Plugins → Add New**, search for DropUI, then install and activate it. Open DropUI, select **Connect your store** and confirm the connection to your DropUI account. On a site without WooCommerce, select **Connect to DropUI**.
-2. **Choose a campaign.** Start with a first-order offer, a free shipping bar or an abandoned cart reminder. Choose the copy and set the rules.
+2. **Choose a campaign.** Start with an offer for first-time buyers, a free shipping bar or an abandoned cart reminder. Write your message and choose when shoppers will see it.
 3. **Launch and review.** Publish your campaign or enable the automation. In the dashboard, see how shoppers respond and which orders DropUI attributed to the campaign.
 
 == Frequently Asked Questions ==
@@ -67,13 +67,13 @@ After activating the plugin, select **Connect your store** and confirm the conne
 
 = What can I try for free? =
 
-On the Free plan you can launch an on-site campaign, such as a free shipping bar, and an automation, such as an abandoned cart reminder, without a credit card. The plan includes up to 50 active contacts and 5,000 store page views per month. A one-time allowance of 100 emails is shared across campaigns and automations. You can store your entire contact database without a limit.
+On the Free plan, you can launch an on-site campaign and set up an automation without a credit card. For example, show a free shipping bar on your site and email shoppers who leave items in their cart. The plan includes up to 50 active contacts and 5,000 store page views per month. You also get a one-time allowance of 100 emails to use across campaigns and automations. You can store as many contacts as you like.
 
 A recipient counts toward your active contact limit when the provider accepts an email, SMS or WhatsApp message for delivery. Each person counts once per billing month.
 
 = How much does a paid plan cost? =
 
-**For the first two months, save 50%.** With monthly USD billing, the plan for up to 250 active contacts costs $9.50 per month for the first two months of your first paid subscription, then $19 per month, tax included. The discount applies automatically through December 31, 2026.
+**Start your first paid subscription and save 50%.** If you pay monthly in USD, the plan for up to 250 active contacts costs $9.50 a month for the first two months, then $19 a month. Both prices include tax. The discount applies automatically through December 31, 2026.
 
 The plan includes unlimited page views for on-site campaigns and help from a specialist to set up campaigns and review results. SMS and WhatsApp are billed separately where available. [See current pricing and offers](https://dropui.com/en-US/pricing/).
 
@@ -83,9 +83,9 @@ You can use purchase history to select your audience. To send an offer, you need
 
 = What do I need to send an abandoned cart reminder? =
 
-Configure your sending channel, enable the abandoned cart automation and choose when to send the reminder. DropUI needs to identify the shopper, and your store must pass their consent to cart tracking. The shopper also needs to have opted in to messages on the selected channel.
+Set up the channel you want to use, turn on abandoned cart reminders and choose how long to wait before sending one. DropUI needs to identify the shopper. Your store must confirm that the shopper has agreed to cart tracking. To receive a reminder, the shopper must also have opted in to messages through that channel.
 
-Available channels depend on the scenario. WhatsApp automations require a business number and a template approved by Meta. SMS is available to accounts billed in PLN for Polish (+48) numbers.
+The channels you can use depend on the automation. For WhatsApp, you need a business number and a message template approved by Meta. If your account is billed in PLN, you can send SMS messages to Polish phone numbers (+48).
 
 = Can I match a campaign to my store’s design? =
 
@@ -159,6 +159,11 @@ The plugin does not connect the site to DropUI until the administrator explicitl
 4. A free shipping progress bar and product recommendations embedded in the store.
 
 == Changelog ==
+
+= 1.0.8 =
+
+* The plugin now has the same name in your WordPress dashboard and the plugin directory.
+* Updated request handling for WooCommerce sync and Polish translations when switching languages.
 
 = 1.0.7 =
 

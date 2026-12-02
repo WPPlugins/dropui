@@ -146,6 +146,7 @@ class StoreService
 
         delete_option('dropui_store_id');
 
+        // Remove all remaining replay protection rows for this site, including unexpired ones.
         global $wpdb;
         $wpdb->query($wpdb->prepare(
             "DELETE FROM {$wpdb->options} WHERE option_name LIKE %s",

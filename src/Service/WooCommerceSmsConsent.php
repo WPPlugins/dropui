@@ -50,8 +50,8 @@ class WooCommerceSmsConsent
 
     public function captureClassic($order): void
     {
-        // WooCommerce calls this after validating the submitted checkout form.
-        if (($_POST[self::CLASSIC_FIELD] ?? null) === '1' && $this->isEnabled()) {
+        // WooCommerce has verified the checkout nonce. Only the submitted checkbox value counts.
+        if ($this->isEnabled() && filter_input(INPUT_POST, self::CLASSIC_FIELD) === '1') {
             $this->capture($order, 'classic');
         }
     }
