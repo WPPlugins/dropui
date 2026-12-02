@@ -4,6 +4,9 @@ namespace DropUI\Service;
 
 class DropuiService
 {
+    public const WOOCOMMERCE_SCOPE_CONFLICT = 'woocommerce_scope_conflict';
+    public const WOOCOMMERCE_BRIDGE_UNAVAILABLE = 'woocommerce_bridge_unavailable';
+
     private function getConfig(): array
     {
         $pluginRoot = dirname(__DIR__, 2);
@@ -314,7 +317,8 @@ class DropuiService
         // the site when WooCommerce is installed or removed after connecting.
         // The backend verifies it with a second signature over the same
         // message extended by a version marker and the platform value.
-        $platform = (new StoreService())->getPlatform();
+        $storeService = new StoreService();
+        $platform = $storeService->getPlatform();
         $platformSignature = hash_hmac(
             'sha256',
             $message . "\n2\n" . $platform,
@@ -330,6 +334,14 @@ class DropuiService
             'platform' => $platform,
             'platform_signature' => $platformSignature,
         ];
+        if ($platform === 'woocommerce') {
+            $payload['commerce_bridge'] = '1';
+            $payload['commerce_bridge_signature'] = hash_hmac(
+                'sha256',
+                $message . "\n2\n" . $platform . "\ncommerce_bridge:1",
+                $authSecret
+            );
+        }
 
         $response = wp_remote_post(
             $loginUrl,
@@ -364,6 +376,15 @@ class DropuiService
             ];
         }
 
+        $code = $data['code'] ?? '';
+        if ($httpCode === 409 && in_array($code, [self::WOOCOMMERCE_SCOPE_CONFLICT, self::WOOCOMMERCE_BRIDGE_UNAVAILABLE], true)) {
+            $storeService->disableCommerceSync();
+            return [
+                'status' => 'error',
+                'notice' => $code,
+            ];
+        }
+
         $redirectUrl = $data['login_url'] ?? null;
 
         if (
@@ -380,6 +401,20 @@ class DropuiService
                     'login_url' => $loginUrl,
                     'data' => $data,
                 ];
+            }
+
+            if ($platform === 'woocommerce') {
+                if (($data['commerce_bridge_ready'] ?? null) === true) {
+                    $storeService->enableCommerceSync();
+                } elseif (array_key_exists('commerce_bridge_ready', $data) || !$storeService->hasCommerceSync()) {
+                    $storeService->disableCommerceSync();
+                    return [
+                        'status' => 'error',
+                        'notice' => self::WOOCOMMERCE_BRIDGE_UNAVAILABLE,
+                    ];
+                }
+            } else {
+                $storeService->disableCommerceSync();
             }
 
             return [

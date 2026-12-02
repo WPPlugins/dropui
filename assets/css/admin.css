@@ -1,11 +1,28 @@
-.dropui-admin {
-    max-width: 1080px;
-    color: #1d2327;
-    letter-spacing: 0;
+body.toplevel_page_dropui {
+    --dropui-account-manager-width: 320px;
+    background: #fff;
 }
 
-.dropui-admin:lang(ko) {
-    word-break: keep-all;
+.dropui-admin {
+    --dropui-ink: #202124;
+    --dropui-muted: #62666d;
+    --dropui-surface: #fff;
+    --dropui-hover: #f0f1f3;
+    --dropui-border: #e2e4e8;
+    --dropui-control-border: #d4d7dc;
+    --dropui-control-hover: #b5bac3;
+    --dropui-primary-hover: #383b40;
+    --dropui-focus: #2463b3;
+    --dropui-focus-ring: rgb(36 99 179 / 12%);
+    --dropui-error: #b42332;
+    --dropui-whatsapp-brand: #25d366;
+    --dropui-shadow: 0 12px 36px rgb(24 30 40 / 14%);
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 76px 32px 64px;
+    color: var(--dropui-ink);
+    font: 14px/1.5 ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    overflow-wrap: anywhere;
 }
 
 .dropui-admin *,
@@ -14,235 +31,417 @@
     box-sizing: border-box;
 }
 
-.dropui-intro {
-    padding: 16px 0 24px;
+.dropui-admin:lang(ko) {
+    word-break: keep-all;
 }
 
-.dropui-admin .dropui-brand {
-    display: flex;
-    align-items: center;
-    gap: 12px;
+.dropui-admin h1,
+.dropui-admin h2,
+.dropui-admin h3,
+.dropui-admin p {
     margin: 0;
     padding: 0;
-    font-size: 22px;
-    font-weight: 600;
-    line-height: 1.4;
-    overflow-wrap: anywhere;
+    color: inherit;
+    line-height: inherit;
 }
 
-.dropui-brand > span {
-    min-width: 0;
-}
-
-.dropui-admin .dropui-intro-summary {
-    max-width: 80ch;
-    margin: 14px 0 0;
-    color: #50575e;
-    font-size: 14px;
-    line-height: 1.7;
-}
-
-.dropui-brand img {
-    flex: 0 0 40px;
-    border-radius: 8px;
+.dropui-admin h1 {
+    max-width: 720px;
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1.25;
+    letter-spacing: -.025em;
+    text-wrap: balance;
 }
 
 .dropui-admin h2 {
-    margin: 0 0 12px;
-    font-size: 20px;
+    font-size: 18px;
+    font-weight: 600;
     line-height: 1.4;
+    letter-spacing: -.015em;
 }
 
 .dropui-admin h3 {
-    margin: 0 0 12px;
-    font-size: 15px;
-    line-height: 1.5;
-}
-
-.dropui-admin p,
-.dropui-admin dd,
-.dropui-admin a,
-.dropui-admin h2,
-.dropui-admin h3 {
-    overflow-wrap: anywhere;
-}
-
-.dropui-connection {
-    display: grid;
-    grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
-    gap: 40px;
-    padding: 28px 0 32px;
-    border-block: 1px solid #c3c4c7;
-}
-
-.dropui-admin .dropui-status {
-    display: flex;
-    align-items: center;
-    gap: 6px;
-    margin: 0 0 12px;
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 600;
 }
 
-.dropui-status--connected,
-.dropui-free {
-    color: #12633b;
+.dropui-admin p + p {
+    margin-top: 8px;
 }
 
-.dropui-status--incomplete {
-    color: #8a4b00;
-}
-
-.dropui-summary {
-    max-width: 56ch;
-    margin: 0 0 22px;
-    font-size: 15px;
-    line-height: 1.6;
-}
-
-.dropui-site {
-    margin: 0 0 22px;
-    padding-inline-start: 12px;
-    border-inline-start: 3px solid #c3c4c7;
-}
-
-.dropui-site dt {
-    margin-bottom: 4px;
-    color: #50575e;
+.dropui-admin .dropui-help {
+    color: var(--dropui-muted);
     font-size: 12px;
 }
 
-.dropui-site dd {
-    margin: 0;
-    font-size: 14px;
-    font-weight: 600;
-    line-height: 1.6;
+.dropui-admin a:not(.dropui-button) {
+    color: var(--dropui-ink);
+    font-weight: 500;
+    text-underline-offset: 3px;
+    text-decoration-color: var(--dropui-control-border);
 }
 
-.dropui-site .dropui-site-url {
-    color: #50575e;
-    font-size: 13px;
-    font-weight: 400;
+.dropui-admin a:not(.dropui-button):hover {
+    text-decoration-color: currentColor;
 }
 
-.dropui-admin .dropui-connect-button {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 10px;
-    min-height: 44px;
-    max-width: 100%;
-    padding: 8px 18px;
+.dropui-admin :is(a, button, input, summary):focus-visible {
+    outline: 2px solid var(--dropui-focus);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px var(--dropui-focus-ring);
+}
+
+.dropui-intro {
+    display: grid;
+    justify-items: center;
+    gap: 12px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.dropui-brand {
+    display: block;
+    object-fit: contain;
+}
+
+.dropui-admin .dropui-intro-summary {
+    max-width: 62ch;
+    color: var(--dropui-muted);
+    line-height: 1.65;
+    text-wrap: pretty;
+}
+
+.dropui-page-flow {
+    display: grid;
+    gap: 32px;
+}
+
+.dropui-section {
+    display: grid;
+    align-content: start;
+    min-width: 0;
+    gap: 16px;
+}
+
+.dropui-sync-help {
+    max-width: 70ch;
+}
+
+.dropui-woo-summary {
+    padding: 16px 18px;
+    border-radius: 8px;
+    color: #0b2230;
+    background-color: #e6f4f9;
+    background-image: linear-gradient(90deg, #c1e7f9, #d0edf9 14%, #e1f3f9 36%, #e6f4f9 65%, #e4f3f9 78%, #dbeef9 90%, #c5e9f8);
+    box-shadow: inset 0 0 0 1px rgb(68 131 205 / 32%);
+}
+
+.dropui-admin .dropui-woo-summary p {
     font-size: 14px;
     line-height: 1.5;
-    white-space: normal;
 }
 
-.dropui-admin .dashicons {
-    flex: 0 0 20px;
-}
-
-.dropui-admin .description {
-    margin-top: 10px;
-    color: #50575e;
-    font-style: normal;
-    line-height: 1.6;
-}
-
-.dropui-account {
-    padding-inline-start: 32px;
-    border-inline-start: 1px solid #c3c4c7;
-}
-
-.dropui-account p {
-    line-height: 1.7;
-}
-
-.dropui-free,
-.dropui-checklist li {
-    display: flex;
-    align-items: flex-start;
-    gap: 8px;
-}
-
-.dropui-admin .dropui-free {
-    margin: 12px 0 0;
-    line-height: 1.6;
-}
-
-.dropui-checklist {
-    margin: 20px 0;
-}
-
-.dropui-checklist li {
-    margin-bottom: 16px;
-    line-height: 1.6;
-}
-
-.dropui-guidance {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 32px;
-    padding: 28px 0;
-}
-
-.dropui-guidance h2 {
-    font-size: 18px;
-}
-
-.dropui-guidance p {
-    margin: 0;
-    color: #50575e;
-    font-size: 14px;
-    line-height: 1.7;
-}
-
-.dropui-guidance p + p {
-    margin-top: 10px;
-}
-
-.dropui-support {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-    padding: 24px 0;
-    border-top: 1px solid #c3c4c7;
-}
-
-.dropui-support h2 {
-    font-size: 15px;
-}
-
-.dropui-support .button {
-    max-width: 100%;
-    white-space: normal;
-}
-
-@media (max-width: 960px) {
-    .dropui-connection {
-        gap: 24px;
-    }
-
-    .dropui-account {
-        padding-inline-start: 24px;
-    }
+.dropui-woo-summary strong {
+    font-weight: 600;
 }
 
 @media (max-width: 600px) {
-    .dropui-connection,
-    .dropui-guidance {
+    .dropui-woo-summary {
+        padding: 16px;
+    }
+}
+
+.dropui-columns {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px 24px;
+}
+
+.dropui-data-fields {
+    margin: 0;
+}
+
+.dropui-data-fields > div {
+    display: grid;
+    align-content: start;
+    gap: 6px;
+}
+
+.dropui-data-fields dt {
+    color: var(--dropui-muted);
+    font-size: 12px;
+}
+
+.dropui-data-fields dd {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.dropui-connection-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.dropui-admin:has(.dropui-account-manager) {
+    padding-bottom: 92px;
+}
+
+.dropui-account-manager {
+    position: fixed;
+    right: max(16px, env(safe-area-inset-right));
+    bottom: max(16px, env(safe-area-inset-bottom));
+    left: max(16px, env(safe-area-inset-left));
+    z-index: 110;
+    max-width: var(--dropui-account-manager-width);
+    margin-left: auto;
+    pointer-events: none;
+}
+
+#wpwrap.wp-responsive-open .dropui-account-manager {
+    display: none;
+}
+
+.dropui-admin .dropui-button.dropui-account-manager__trigger {
+    display: flex;
+    width: fit-content;
+    min-height: 64px;
+    gap: 12px;
+    margin-left: auto;
+    padding: 9px 20px 9px 9px;
+    border-color: transparent;
+    border-radius: 999px;
+    background: var(--dropui-whatsapp-brand);
+    box-shadow: var(--dropui-shadow);
+    list-style: none;
+    pointer-events: auto;
+}
+
+.dropui-admin .dropui-button.dropui-account-manager__trigger:hover {
+    border-color: transparent;
+    background: color-mix(in srgb, var(--dropui-whatsapp-brand) 92%, var(--dropui-ink));
+}
+
+.dropui-account-manager__trigger::-webkit-details-marker {
+    display: none;
+}
+
+.dropui-account-manager img {
+    flex: none;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.dropui-account-manager__identity {
+    display: grid;
+    gap: 1px;
+    font-size: 13px;
+    line-height: 1.25;
+    text-align: left;
+}
+
+.dropui-account-manager__identity strong {
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.dropui-account-manager__card {
+    position: absolute;
+    right: 0;
+    bottom: calc(100% + 12px);
+    width: 100%;
+    max-height: calc(100dvh - 104px - env(safe-area-inset-bottom));
+    overflow-y: auto;
+    padding: 16px;
+    border: 1px solid var(--dropui-border);
+    border-radius: 12px;
+    background: var(--dropui-surface);
+    box-shadow: var(--dropui-shadow);
+    pointer-events: auto;
+}
+
+.dropui-account-manager__header {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.dropui-admin .dropui-account-manager__header h2 {
+    font-size: 16px;
+    letter-spacing: 0;
+}
+
+.dropui-admin .dropui-account-manager__card p {
+    margin: 12px 0 8px;
+    color: var(--dropui-muted);
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+.dropui-account-manager__links {
+    display: grid;
+    justify-items: start;
+}
+
+.dropui-account-manager__links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 38px;
+}
+
+.dropui-icon {
+    flex: none;
+}
+
+.dropui-admin .dropui-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    max-width: 100%;
+    min-height: 38px;
+    padding: 8px 14px;
+    border: 1px solid var(--dropui-control-border);
+    border-radius: 8px;
+    background: var(--dropui-surface);
+    color: var(--dropui-ink);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.4;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+    transition: background-color 120ms ease, border-color 120ms ease;
+}
+
+.dropui-admin .dropui-button:hover {
+    border-color: var(--dropui-control-hover);
+    background: var(--dropui-hover);
+}
+
+.dropui-admin .dropui-button--primary {
+    border-color: var(--dropui-ink);
+    background: var(--dropui-ink);
+    color: var(--dropui-surface);
+}
+
+.dropui-admin .dropui-button--primary:hover {
+    border-color: var(--dropui-primary-hover);
+    background: var(--dropui-primary-hover);
+    color: var(--dropui-surface);
+}
+
+.dropui-admin .dropui-button--disconnect {
+    color: var(--dropui-error);
+}
+
+.dropui-feedback {
+    margin-bottom: 16px;
+    padding: 12px 16px;
+    border-radius: 8px;
+}
+
+.dropui-feedback--success {
+    background: #ecf7f1;
+    color: #176b4d;
+}
+
+.dropui-feedback--warning {
+    background: #fff8e8;
+    color: #85530b;
+}
+
+.dropui-feedback--error {
+    background: #fff0f1;
+    color: var(--dropui-error);
+}
+
+.dropui-settings form {
+    display: grid;
+    align-content: start;
+    justify-items: start;
+    gap: 12px;
+}
+
+.dropui-settings .dropui-help {
+    margin: 0;
+}
+
+.dropui-check {
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.dropui-check input[type="checkbox"] {
+    display: inline-grid;
+    flex: none;
+    place-content: center;
+    width: 16px;
+    height: 16px;
+    margin: 2px 0 0;
+    border-color: var(--dropui-control-border);
+    border-radius: 4px;
+}
+
+.dropui-check input[type="checkbox"]:checked {
+    border-color: var(--dropui-ink);
+    background: var(--dropui-ink);
+}
+
+.dropui-check input[type="checkbox"]:checked::before {
+    float: none;
+    width: 5px;
+    height: 8px;
+    margin: -1px 0 0;
+    border: solid var(--dropui-surface);
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+    content: "";
+}
+
+@media (forced-colors: active) {
+    .dropui-check input[type="checkbox"]:checked {
+        border-color: Highlight;
+        background: Highlight;
+        forced-color-adjust: none;
+    }
+
+    .dropui-check input[type="checkbox"]:checked::before {
+        border-color: HighlightText;
+    }
+}
+
+@media (min-width: 783px) {
+    body.toplevel_page_dropui:has(.dropui-account-manager) #wpfooter {
+        padding-inline-end: calc(var(--dropui-account-manager-width) + 28px);
+    }
+}
+
+@media (max-width: 782px) {
+    .dropui-admin {
+        padding: 72px 16px 40px;
+    }
+
+    .dropui-intro {
+        margin-bottom: 32px;
+    }
+
+    .dropui-admin h1 {
+        font-size: 26px;
+    }
+
+    .dropui-admin .dropui-button,
+    .dropui-account-manager__links a {
+        min-height: 44px;
+    }
+
+    .dropui-columns {
         grid-template-columns: minmax(0, 1fr);
-    }
-
-    .dropui-account {
-        padding: 24px 0 0;
-        border-inline-start: 0;
-        border-top: 1px solid #c3c4c7;
-    }
-
-    .dropui-support {
-        align-items: flex-start;
-        flex-direction: column;
     }
 }

@@ -1,0 +1,321 @@
+# Polish interface for DropUI.
+# Copyright (C) 2026 DropUI
+# This file is distributed under the same license as the DropUI plugin.
+msgid ""
+msgstr ""
+"Project-Id-Version: DropUI 1.0.6\n"
+"Report-Msgid-Bugs-To: support@dropui.com\n"
+"POT-Creation-Date: 2026-09-09 22:50+0200\n"
+"PO-Revision-Date: 2026-09-09 22:50+0200\n"
+"Last-Translator: DropUI <support@dropui.com>\n"
+"Language-Team: Polish\n"
+"Language: pl_PL\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n == 1 ? 0 : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 1 : 2);\n"
+"X-Domain: dropui\n"
+
+msgid "Connect to DropUI"
+msgstr "Połącz z DropUI"
+
+msgid "Open DropUI"
+msgstr "Otwórz DropUI"
+
+msgid "Open DropUI dashboard"
+msgstr "Otwórz panel DropUI"
+
+msgid "Reconnect to DropUI"
+msgstr "Połącz ponownie z DropUI"
+
+msgid "Form security check failed."
+msgstr "Nie udało się zweryfikować formularza. Odśwież stronę i spróbuj ponownie."
+
+msgid "The WordPress site is not currently connected to DropUI."
+msgstr "Witryna WordPress nie jest obecnie połączona z DropUI."
+
+msgid "Redirecting to DropUI..."
+msgstr "Przekierowanie do DropUI..."
+
+msgid "The WordPress site has been connected to DropUI."
+msgstr "Witryna WordPress została połączona z DropUI."
+
+msgid "The WordPress site has been connected to DropUI, but automatic login failed. Try going to DropUI again."
+msgstr "Witryna WordPress została połączona z DropUI, ale automatyczne logowanie się nie powiodło. Spróbuj ponownie otworzyć DropUI."
+
+msgid "The callback data from DropUI is missing."
+msgstr "Brakuje danych potwierdzających połączenie z DropUI. Spróbuj połączyć witrynę ponownie."
+
+msgid "The site identifier does not match this WordPress site."
+msgstr "Identyfikator witryny nie odpowiada tej witrynie WordPress."
+
+msgid "Could not retrieve complete connection data from DropUI."
+msgstr "Nie udało się pobrać kompletnych danych połączenia z DropUI."
+
+msgid "Connected"
+msgstr "Połączono"
+
+msgid "Your website is connected"
+msgstr "Twoja witryna jest połączona"
+
+msgid "Open the DropUI dashboard to create and publish campaigns."
+msgstr "Otwórz panel DropUI, aby tworzyć i publikować kampanie."
+
+msgid "Connection incomplete"
+msgstr "Połączenie niedokończone"
+
+msgid "Complete your connection"
+msgstr "Dokończ połączenie witryny"
+
+msgid "Some connection details are missing. Your website is not fully connected to DropUI yet."
+msgstr "Brakuje części danych połączenia. Twoja witryna nie jest jeszcze w pełni połączona z DropUI."
+
+msgid "Not connected"
+msgstr "Nie połączono"
+
+msgid "Connect your website"
+msgstr "Połącz swoją witrynę"
+
+msgid "Sign in or create a free DropUI account to connect your website."
+msgstr "Zaloguj się lub utwórz bezpłatne konto DropUI, aby połączyć swoją witrynę."
+
+msgid "DropUI - More Sales from the Traffic You Already Have"
+msgstr "DropUI - Więcej sprzedaży z ruchu, który już masz"
+
+msgid "Capture leads, recover abandoned carts and grow sales. Reach visitors with relevant offers while they browse your site and after they leave."
+msgstr "Zbieraj kontakty, odzyskuj koszyki i zwiększaj sprzedaż. Docieraj z dopasowaną ofertą podczas wizyty na Twojej stronie i po jej zakończeniu."
+
+msgid "Warning:"
+msgstr "Uwaga:"
+
+msgid "The WordPress administrator email address has changed since the site was connected to DropUI."
+msgstr "Adres e-mail administratora WordPress zmienił się od czasu połączenia witryny z DropUI."
+
+msgid "Email used when connecting:"
+msgstr "Adres e-mail użyty przy połączeniu:"
+
+msgid "Current WordPress email:"
+msgstr "Obecny adres e-mail w WordPressie:"
+
+msgid "If this change was intentional, disconnect the integration and reconnect the WordPress site."
+msgstr "Jeśli ta zmiana była zamierzona, odłącz integrację i ponownie połącz witrynę WordPress."
+
+msgid "Website"
+msgstr "Witryna"
+
+msgid "Opens in a new tab. Your WordPress panel stays open."
+msgstr "Otwiera nową kartę. Panel WordPress pozostaje otwarty."
+
+msgid "Campaigns and results"
+msgstr "Kampanie i wyniki"
+
+msgid "Campaign editor and AI Assistant"
+msgstr "Edytor kampanii i Asystent AI"
+
+msgid "Audiences and display rules"
+msgstr "Odbiorcy i reguły wyświetlania"
+
+msgid "Statistics and A/B tests"
+msgstr "Statystyki i testy A/B"
+
+msgid "Start with the Free plan"
+msgstr "Zacznij od planu Free"
+
+msgid "No credit card required"
+msgstr "Bez karty płatniczej"
+
+msgid "Free plan limits apply. WhatsApp is billed separately."
+msgstr "Obowiązują limity planu Free. WhatsApp jest rozliczany osobno."
+
+msgid "Plans and limits"
+msgstr "Plany i limity"
+
+msgid "(opens in a new tab)"
+msgstr "(otwiera nową kartę)"
+
+msgid "After connecting your website, you will create and publish campaigns in the DropUI dashboard."
+msgstr "Po połączeniu witryny przygotujesz i opublikujesz kampanie w panelu DropUI."
+
+#, php-format
+msgid "Choose a %s, use the AI Assistant or create your own campaign. Based on your description, the Assistant suggests copy, a layout and calls to action."
+msgstr "Wybierz %s, skorzystaj z Asystenta AI lub stwórz własną kampanię. Na podstawie Twojego opisu Asystent zaproponuje treść, układ i przyciski."
+
+msgid "ready-made scenario"
+msgstr "gotowy scenariusz"
+
+msgid "Help from an onboarding specialist"
+msgstr "Wsparcie opiekuna wdrożeniowego"
+
+msgid "On the Start plan and above, a specialist helps you set up DropUI, create and launch campaigns, and review results. You also get advice on improvements and next steps."
+msgstr "Od planu Start opiekun pomoże Ci skonfigurować DropUI, przygotować i uruchomić kampanie oraz przeanalizować wyniki. Podpowie, co poprawić i jakie działania uruchomić dalej."
+
+msgid "Support"
+msgstr "Pomoc"
+
+msgid "Disconnect DropUI integration"
+msgstr "Odłącz integrację DropUI"
+
+msgid "Are you sure you want to disconnect this WordPress site from your DropUI account?"
+msgstr "Czy na pewno chcesz odłączyć tę witrynę WordPress od konta DropUI?"
+
+msgid "Unauthorized DropUI callback."
+msgstr "Brak uprawnień do potwierdzenia połączenia z DropUI."
+
+msgid "Unauthorized"
+msgstr "Brak uprawnień"
+
+msgid "Redirecting to DropUI"
+msgstr "Przekierowanie do DropUI"
+
+msgid "The WordPress site has been connected to DropUI. Redirecting..."
+msgstr "Witryna WordPress została połączona z DropUI. Trwa przekierowanie..."
+
+msgid "Missing DropUI base_url configuration."
+msgstr "Brakuje konfiguracji adresu usługi DropUI."
+
+msgid "Invalid JSON response from DropUI."
+msgstr "DropUI zwróciło odpowiedź w nieprawidłowym formacie. Spróbuj ponownie."
+
+msgid "Invalid redirect URL from DropUI."
+msgstr "DropUI zwróciło nieprawidłowy adres przekierowania."
+
+msgid "Missing redirect URL from DropUI."
+msgstr "W odpowiedzi DropUI brakuje adresu przekierowania."
+
+msgid "Invalid master script URL from DropUI."
+msgstr "DropUI zwróciło nieprawidłowy adres skryptu kampanii."
+
+msgid "Failed to exchange the DropUI connection code."
+msgstr "Nie udało się potwierdzić kodu połączenia z DropUI."
+
+msgid "Missing signed login credentials for the WordPress site."
+msgstr "Brakuje danych uwierzytelniających do logowania tej witryny WordPress."
+
+msgid "Invalid login URL from DropUI."
+msgstr "DropUI zwróciło nieprawidłowy adres logowania."
+
+msgid "Failed to create a signed login URL for the WordPress site."
+msgstr "Nie udało się utworzyć bezpiecznego adresu logowania dla tej witryny WordPress."
+
+msgid "Missing disconnect credentials for the WordPress site."
+msgstr "Brakuje danych uwierzytelniających do odłączenia tej witryny WordPress."
+
+msgid "The DropUI integration has been disconnected."
+msgstr "Integracja z DropUI została odłączona."
+
+msgid "Failed to disconnect the WordPress site from DropUI."
+msgstr "Nie udało się odłączyć witryny WordPress od DropUI."
+
+msgid "Unable to initialize DropUI auth secret encryption."
+msgstr "Nie udało się uruchomić szyfrowania danych uwierzytelniających DropUI."
+
+msgid "Unable to encrypt DropUI auth secret."
+msgstr "Nie udało się zaszyfrować danych uwierzytelniających DropUI."
+
+msgid "Unable to encode DropUI auth secret."
+msgstr "Nie udało się zakodować danych uwierzytelniających DropUI."
+
+msgid "Open DropUI and start synchronization"
+msgstr "Otwórz DropUI i rozpocznij synchronizację"
+
+msgid "Connecting synchronizes products, orders and customer contact details with DropUI. Existing marketing consents are not imported automatically."
+msgstr "Po połączeniu produkty, zamówienia i dane kontaktowe klientów będą synchronizowane z DropUI. Istniejące zgody marketingowe nie są importowane automatycznie."
+
+msgid "Cart tracking requires an explicit marketing decision from a consent manager compatible with WP Consent API or a configured consent integration."
+msgstr "Śledzenie koszyków wymaga wyraźnej decyzji dotyczącej marketingu z menedżera zgód zgodnego z WP Consent API lub skonfigurowanej integracji zgód."
+
+msgid "Synchronize MailPoet newsletter subscriptions"
+msgstr "Synchronizuj subskrypcje newslettera z MailPoet"
+
+msgid "I confirm that these lists contain permission to send this store’s marketing emails."
+msgstr "Potwierdzam, że te listy zawierają zgodę na otrzymywanie wiadomości marketingowych tego sklepu."
+
+msgid "Save settings"
+msgstr "Zapisz ustawienia"
+
+msgid "Settings saved."
+msgstr "Zapisano ustawienia."
+
+msgid "Confirm the marketing permission before enabling synchronization."
+msgstr "Potwierdź zgodę na komunikację marketingową przed włączeniem synchronizacji."
+
+msgid "Ask for SMS marketing consent at checkout"
+msgstr "Pytaj o zgodę na marketing SMS przy składaniu zamówienia"
+
+msgid "SMS marketing in DropUI supports Polish phone numbers."
+msgstr "Marketing SMS w DropUI obsługuje polskie numery telefonów."
+
+msgid "Update WooCommerce to collect SMS consent in the Checkout block."
+msgstr "Zaktualizuj WooCommerce, aby zbierać zgody SMS w bloku zamówienia."
+
+msgid "I agree to receive marketing text messages from this store at the phone number provided."
+msgstr "Zgadzam się na otrzymywanie SMS-ów marketingowych od tego sklepu na podany numer telefonu."
+
+msgid "Your WooCommerce store is connected"
+msgstr "Sklep WooCommerce jest połączony"
+
+msgid "Your WordPress site is connected"
+msgstr "Witryna WordPress jest połączona"
+
+msgid "WooCommerce detected."
+msgstr "Wykryliśmy WooCommerce."
+
+msgid "Start synchronization to import products, orders and customer contact details."
+msgstr "Uruchom synchronizację, aby zaimportować produkty, zamówienia i dane kontaktowe kupujących."
+
+msgid "Marketing consents"
+msgstr "Zgody marketingowe"
+
+msgid "SMS at checkout"
+msgstr "SMS przy składaniu zamówienia"
+
+msgid "Customers decide whether to subscribe. DropUI supports Polish phone numbers for SMS marketing."
+msgstr "Kupujący sami wybierają, czy chcą otrzymywać SMS-y. DropUI obsługuje polskie numery telefonów."
+
+msgid "Save SMS settings"
+msgstr "Zapisz ustawienia SMS"
+
+msgid "Email from MailPoet"
+msgstr "Subskrypcje e-mail z MailPoet"
+
+msgid "Save MailPoet settings"
+msgstr "Zapisz ustawienia MailPoet"
+
+msgid "Connect your store"
+msgstr "Połącz sklep"
+
+msgid "Your store"
+msgstr "Twój sklep"
+
+msgid "Grow sales in your WooCommerce store"
+msgstr "Zwiększ sprzedaż w sklepie WooCommerce"
+
+msgid "Collect contacts on your WordPress site"
+msgstr "Zbieraj kontakty na stronie WordPress"
+
+msgid "Connect your store to DropUI to recommend products based on purchase history and encourage repeat orders."
+msgstr "Połącz sklep z DropUI, by polecać produkty na podstawie historii zakupów i zachęcać klientów do kolejnych zamówień."
+
+msgid "Add a newsletter signup form. You will see new signups in DropUI."
+msgstr "Dodaj formularz zapisu na newsletter. Nowe zgłoszenia zobaczysz w DropUI."
+
+msgid "After you connect, DropUI imports products, orders and customer contact details."
+msgstr "Po połączeniu DropUI zaimportuje produkty, zamówienia i dane kontaktowe kupujących."
+
+msgid "Site name"
+msgstr "Nazwa witryny"
+
+msgid "Site address"
+msgstr "Adres witryny"
+
+msgid "Your account manager"
+msgstr "Twój opiekun konta"
+
+msgid "I can help you connect your store, choose a plan or launch a campaign. Email me."
+msgstr "Pomogę Ci podłączyć sklep, dobrać plan albo uruchomić kampanię. Napisz do mnie."
+
+msgid "This domain already has a WooCommerce store connected to DropUI. Use a separate domain or subdomain for this store."
+msgstr "Na tej domenie działa już sklep WooCommerce połączony z DropUI. Użyj osobnej domeny albo subdomeny dla tego sklepu."
+
+msgid "WooCommerce synchronization could not start. Try again or contact your account manager."
+msgstr "Nie udało się uruchomić synchronizacji WooCommerce. Spróbuj ponownie lub skontaktuj się z opiekunem konta."

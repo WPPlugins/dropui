@@ -7,6 +7,17 @@ use DropUI\Service\StoreService;
 
 class ExchangeCallbackHandler
 {
+    public static function enqueueCompletionScript(): void
+    {
+        wp_enqueue_script(
+            'dropui-exchange-callback',
+            plugins_url('assets/js/exchange-callback.js', dirname(__DIR__, 2) . '/dropui-wordpress-app.php'),
+            [],
+            DROPUI_VERSION,
+            true
+        );
+    }
+
     public function handle(): void
     {
         if (!is_user_logged_in() || !current_user_can('manage_options')) {
@@ -73,12 +84,13 @@ class ExchangeCallbackHandler
             $this->redirectToDropuiWithOpenerRefresh($loginResult['redirect_url']);
         }
 
-        $this->redirectWithStatus('connected_login_failed');
+        $this->redirectWithStatus($loginResult['notice'] ?? 'connected_login_failed');
     }
 
     private function redirectToDropuiWithOpenerRefresh(string $redirectUrl): void
     {
         $safeRedirectUrl = esc_url_raw($redirectUrl);
+        self::enqueueCompletionScript();
 
         header('Content-Type: text/html; charset=' . get_option('blog_charset'));
 

@@ -36,5 +36,24 @@ class MasterScriptLoader
                 'in_footer' => false,
             ]
         );
+        if ($storeService->hasCommerceSync()) {
+            $path = wp_parse_url(get_site_url(), PHP_URL_PATH);
+            $cookiePath = '/' . trim((string) $path, '/');
+            $config = [
+                'storeId' => $storeService->getConnectedStoreId(),
+                'cart' => rest_url('wc/store/v1/cart'),
+                'add' => rest_url('wc/store/v1/cart/add-item'),
+                'cartPage' => wc_get_cart_url(),
+                'cookiePath' => $cookiePath === '/' ? '/' : $cookiePath . '/',
+                'consentApiAvailable' => function_exists('wp_has_consent'),
+                'orderId' => is_order_received_page() ? absint(get_query_var('order-received')) : 0,
+                'productId' => is_product() ? get_queried_object_id() : 0,
+            ];
+            wp_add_inline_script(
+                self::SCRIPT_HANDLE,
+                'window.__dropuiWooCommerce = ' . wp_json_encode($config) . ';',
+                'before'
+            );
+        }
     }
 }

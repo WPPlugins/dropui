@@ -11,5 +11,8 @@ return array(
     'DropUI\\Admin\\ExchangeCallbackHandler' => $baseDir . '/src/Admin/ExchangeCallbackHandler.php',
     'DropUI\\Frontend\\MasterScriptLoader' => $baseDir . '/src/Frontend/MasterScriptLoader.php',
     'DropUI\\Service\\DropuiService' => $baseDir . '/src/Service/DropuiService.php',
+    'DropUI\\Service\\MailPoetConsent' => $baseDir . '/src/Service/MailPoetConsent.php',
     'DropUI\\Service\\StoreService' => $baseDir . '/src/Service/StoreService.php',
+    'DropUI\\Service\\WooCommerceBridge' => $baseDir . '/src/Service/WooCommerceBridge.php',
+    'DropUI\\Service\\WooCommerceSmsConsent' => $baseDir . '/src/Service/WooCommerceSmsConsent.php',
 );

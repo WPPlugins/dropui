@@ -173,10 +173,6 @@ msgid "(opens in a new tab)"
 msgstr ""
 
 #: src/Admin/AdminPage.php
-msgid "Start with one campaign"
-msgstr ""
-
-#: src/Admin/AdminPage.php
 msgid "After connecting your website, you will create and publish campaigns in the DropUI dashboard."
 msgstr ""
 
@@ -283,4 +279,142 @@ msgstr ""
 
 #: src/Service/StoreService.php
 msgid "Unable to encode DropUI auth secret."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Open DropUI and start synchronization"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Connecting synchronizes products, orders and customer contact details with DropUI. Existing marketing consents are not imported automatically."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Cart tracking requires an explicit marketing decision from a consent manager compatible with WP Consent API or a configured consent integration."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Synchronize MailPoet newsletter subscriptions"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "I confirm that these lists contain permission to send this store’s marketing emails."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Save settings"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Settings saved."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Confirm the marketing permission before enabling synchronization."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Ask for SMS marketing consent at checkout"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "SMS marketing in DropUI supports Polish phone numbers."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Update WooCommerce to collect SMS consent in the Checkout block."
+msgstr ""
+
+#: src/Service/WooCommerceSmsConsent.php
+msgid "I agree to receive marketing text messages from this store at the phone number provided."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Your WooCommerce store is connected"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Your WordPress site is connected"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "WooCommerce detected."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Start synchronization to import products, orders and customer contact details."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Marketing consents"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "SMS at checkout"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Customers decide whether to subscribe. DropUI supports Polish phone numbers for SMS marketing."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Save SMS settings"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Email from MailPoet"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Save MailPoet settings"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Connect your store"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Your store"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Grow sales in your WooCommerce store"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Collect contacts on your WordPress site"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Connect your store to DropUI to recommend products based on purchase history and encourage repeat orders."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Add a newsletter signup form. You will see new signups in DropUI."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "After you connect, DropUI imports products, orders and customer contact details."
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Site name"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Site address"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "Your account manager"
+msgstr ""
+
+#: src/Admin/AdminPage.php
+msgid "I can help you connect your store, choose a plan or launch a campaign. Email me."
+msgstr ""
+
+msgid "This domain already has a WooCommerce store connected to DropUI. Use a separate domain or subdomain for this store."
+msgstr ""
+
+msgid "WooCommerce synchronization could not start. Try again or contact your account manager."
 msgstr ""

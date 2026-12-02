@@ -4,6 +4,9 @@ namespace DropUI\Service;
 
 class StoreService
 {
+    // The base WooCommerce integration synchronizes store data only.
+    public const WOO_MARKETING_CONSENTS_ENABLED = false;
+
     private const AUTH_SECRET_PREFIX = 'dropui_encrypted_v1:';
     private const AUTH_SECRET_CIPHER = 'aes-256-cbc';
 
@@ -35,6 +38,23 @@ class StoreService
     public function getPlatform(): string
     {
         return class_exists('WooCommerce') ? 'woocommerce' : 'wordpress';
+    }
+
+    public function hasCommerceSync(): bool
+    {
+        return class_exists('WooCommerce') && get_option('dropui_commerce_sync_enabled') === '1';
+    }
+
+    public function enableCommerceSync(): void
+    {
+        if (class_exists('WooCommerce')) {
+            update_option('dropui_commerce_sync_enabled', '1', false);
+        }
+    }
+
+    public function disableCommerceSync(): void
+    {
+        delete_option('dropui_commerce_sync_enabled');
     }
 
     public function getStoreId(): ?string
@@ -111,6 +131,9 @@ class StoreService
 
     public function clearConnection(): void
     {
+        delete_option('dropui_mailpoet_sync_enabled');
+        delete_option(WooCommerceSmsConsent::OPTION);
+        $this->disableCommerceSync();
         delete_option('dropui_auth_secret');
         delete_option('dropui_connected_store_id');
         delete_option('dropui_connected_admin_email');
@@ -122,6 +145,12 @@ class StoreService
         $this->clearConnection();
 
         delete_option('dropui_store_id');
+
+        global $wpdb;
+        $wpdb->query($wpdb->prepare(
+            "DELETE FROM {$wpdb->options} WHERE option_name LIKE %s",
+            $wpdb->esc_like(WooCommerceBridge::REQUEST_NONCE_PREFIX) . '%'
+        ));
     }
 
     private function encryptAuthSecret(string $authSecret): string

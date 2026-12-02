@@ -19,6 +19,26 @@ document.addEventListener('DOMContentLoaded', function () {
         window.opener.location.reload();
     }
 
+    const accountManager = adminPage.querySelector('[data-dropui-account-manager]');
+    if (accountManager) {
+        const closeOutside = function (event) {
+            if (accountManager.open && !accountManager.contains(event.target)) {
+                accountManager.open = false;
+            }
+        };
+        document.addEventListener('pointerdown', closeOutside);
+        document.addEventListener('focusin', closeOutside);
+        accountManager.addEventListener('keydown', function (event) {
+            if (event.key !== 'Escape' || !accountManager.open) {
+                return;
+            }
+            event.preventDefault();
+            event.stopPropagation();
+            accountManager.open = false;
+            accountManager.querySelector('summary').focus({ preventScroll: true });
+        });
+    }
+
     const disconnectButton = adminPage.querySelector(
         '[data-dropui-disconnect-confirm]'
     );

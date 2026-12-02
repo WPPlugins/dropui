@@ -4,7 +4,7 @@
 Plugin Name: DropUI – Popups, Lead Generation & Marketing Automation
 Plugin URI: https://dropui.com/integrations/wordpress
 Description: Connect your WordPress site to DropUI and manage your campaigns from your DropUI account.
-Version: 1.0.6
+Version: 1.0.7
 Requires at least: 6.3
 Requires PHP: 7.4
 Author: DropUI
@@ -20,7 +20,7 @@ if (!defined('ABSPATH')) {
 }
 
 if (!defined('DROPUI_VERSION')) {
-    define('DROPUI_VERSION', '1.0.6');
+    define('DROPUI_VERSION', '1.0.7');
 }
 
 require_once __DIR__ . '/vendor/autoload.php';
@@ -28,8 +28,40 @@ require_once __DIR__ . '/vendor/autoload.php';
 use DropUI\Admin\AdminPage;
 use DropUI\Admin\ExchangeCallbackHandler;
 use DropUI\Frontend\MasterScriptLoader;
+use DropUI\Service\WooCommerceBridge;
+use DropUI\Service\WooCommerceSmsConsent;
 
 (new MasterScriptLoader())->register();
+
+add_action('admin_post_nopriv_dropui_commerce_read', [new WooCommerceBridge(), 'handle']);
+add_action('admin_post_dropui_commerce_read', [new WooCommerceBridge(), 'handle']);
+add_action('woocommerce_checkout_create_order', [new WooCommerceBridge(), 'captureCartToken']);
+add_action('woocommerce_store_api_checkout_update_order_meta', [new WooCommerceBridge(), 'captureCartToken']);
+$dropuiSmsConsent = new WooCommerceSmsConsent();
+add_action('woocommerce_init', [$dropuiSmsConsent, 'registerBlockField']);
+add_action('woocommerce_after_order_notes', [$dropuiSmsConsent, 'renderClassicField']);
+add_action('woocommerce_checkout_create_order', [$dropuiSmsConsent, 'captureClassic']);
+add_action('woocommerce_store_api_checkout_update_order_from_request', [$dropuiSmsConsent, 'readBlockSubmission'], 10, 2);
+add_action('woocommerce_store_api_checkout_order_processed', [$dropuiSmsConsent, 'captureBlock']);
+add_filter('wp_consent_api_registered_' . plugin_basename(__FILE__), '__return_true');
+add_action('before_woocommerce_init', function () {
+    if (class_exists('Automattic\\WooCommerce\\Utilities\\FeaturesUtil')) {
+        \Automattic\WooCommerce\Utilities\FeaturesUtil::declare_compatibility(
+            'custom_order_tables', __FILE__, true
+        );
+    }
+});
+
+// WooCommerce registers checkout fields at init priority 0.
+add_action('init', function () {
+    load_plugin_textdomain('dropui', false, dirname(plugin_basename(__FILE__)) . '/languages');
+
+    if (determine_locale() === 'pl_PL') {
+        // Keep WordPress.org translations and supplement them with bundled Polish strings.
+        get_translations_for_domain('dropui');
+        load_textdomain('dropui', __DIR__ . '/languages/dropui-pl_PL.mo', 'pl_PL');
+    }
+}, -1);
 
 add_action('admin_enqueue_scripts', function ($hook) {
     if ($hook !== 'toplevel_page_dropui') {
@@ -39,7 +71,7 @@ add_action('admin_enqueue_scripts', function ($hook) {
     wp_enqueue_style(
         'dropui-admin',
         plugin_dir_url(__FILE__) . 'assets/css/admin.css',
-        ['dashicons'],
+        [],
         DROPUI_VERSION
     );
 
@@ -73,7 +105,8 @@ register_activation_hook(__FILE__, function () {
 // them instead of hidden behind a menu item. The flag is removed on the first
 // run, so this happens once and never again.
 add_action('admin_init', function () {
-    if (!get_option('dropui_activation_redirect')) {
+    if ((defined('WP_CLI') && WP_CLI) || wp_doing_ajax() || is_network_admin() ||
+        !current_user_can('manage_options') || !get_option('dropui_activation_redirect')) {
         return;
     }
 
@@ -85,26 +118,10 @@ add_action('admin_init', function () {
         return;
     }
 
-    if (wp_doing_ajax() || is_network_admin()) {
-        return;
-    }
-
-    if (!current_user_can('manage_options')) {
-        return;
-    }
-
     wp_safe_redirect(admin_url('admin.php?page=dropui'));
     exit;
 });
 
 add_action('admin_post_dropui_exchange_callback', function () {
-    wp_enqueue_script(
-        'dropui-exchange-callback',
-        plugin_dir_url(__FILE__) . 'assets/js/exchange-callback.js',
-        [],
-        DROPUI_VERSION,
-        true
-    );
-
     (new ExchangeCallbackHandler())->handle();
 });

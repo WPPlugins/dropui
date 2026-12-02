@@ -4,17 +4,17 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit9cf46fb4a3420468178145ec79ef6d1a
+class ComposerStaticInit7b0e39a6d42788a3e8fd4fca5668bebf
 {
     public static $prefixLengthsPsr4 = array (
-        'D' =>
+        'D' => 
         array (
             'DropUI\\' => 7,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'DropUI\\' =>
+        'DropUI\\' => 
         array (
             0 => __DIR__ . '/../..' . '/src',
         ),
@@ -26,15 +26,18 @@ class ComposerStaticInit9cf46fb4a3420468178145ec79ef6d1a
         'DropUI\\Admin\\ExchangeCallbackHandler' => __DIR__ . '/../..' . '/src/Admin/ExchangeCallbackHandler.php',
         'DropUI\\Frontend\\MasterScriptLoader' => __DIR__ . '/../..' . '/src/Frontend/MasterScriptLoader.php',
         'DropUI\\Service\\DropuiService' => __DIR__ . '/../..' . '/src/Service/DropuiService.php',
+        'DropUI\\Service\\MailPoetConsent' => __DIR__ . '/../..' . '/src/Service/MailPoetConsent.php',
         'DropUI\\Service\\StoreService' => __DIR__ . '/../..' . '/src/Service/StoreService.php',
+        'DropUI\\Service\\WooCommerceBridge' => __DIR__ . '/../..' . '/src/Service/WooCommerceBridge.php',
+        'DropUI\\Service\\WooCommerceSmsConsent' => __DIR__ . '/../..' . '/src/Service/WooCommerceSmsConsent.php',
     );
 
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit9cf46fb4a3420468178145ec79ef6d1a::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit9cf46fb4a3420468178145ec79ef6d1a::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit9cf46fb4a3420468178145ec79ef6d1a::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit7b0e39a6d42788a3e8fd4fca5668bebf::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit7b0e39a6d42788a3e8fd4fca5668bebf::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit7b0e39a6d42788a3e8fd4fca5668bebf::$classMap;
 
         }, null, ClassLoader::class);
     }
